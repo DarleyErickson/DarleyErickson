@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#07010f"/>
+      <stop offset="0.55" stop-color="#1a0433"/>
+      <stop offset="1" stop-color="#3b0a6b"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff2a6d"/>
+      <stop offset="1" stop-color="#b026ff"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e0aaff"/>
+      <stop offset="0.5" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e0aaff"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="sunclip"><circle cx="600" cy="205" r="95"/></clipPath>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000" opacity="0.25"/>
+    </pattern>
+    <style>
+      .grid line { stroke: #b026ff; stroke-width: 1.4; opacity: .75 }
+      .hl { animation: run 2.2s linear infinite }
+      @keyframes run { from { transform: translateY(0) } to { transform: translateY(26px) } }
+      .t1 { animation: g1 3.2s infinite steps(1) }
+      .t2 { animation: g2 3.2s infinite steps(1) }
+      @keyframes g1 { 0%,86%,100% { transform: translate(0,0); opacity: 0 } 88% { transform: translate(-6px,2px); opacity: .9 } 92% { transform: translate(4px,-2px); opacity: .9 } 95% { transform: translate(-2px,0); opacity: .9 } }
+      @keyframes g2 { 0%,86%,100% { transform: translate(0,0); opacity: 0 } 88% { transform: translate(6px,-2px); opacity: .9 } 92% { transform: translate(-4px,2px); opacity: .9 } 95% { transform: translate(3px,1px); opacity: .9 } }
+      .flicker { animation: fl 5s infinite }
+      @keyframes fl { 0%,19%,21%,23%,55%,57%,100% { opacity: 1 } 20%,22%,56% { opacity: .35 } }
+      .blink { animation: bl 1s steps(1) infinite }
+      @keyframes bl { 50% { opacity: 0 } }
+      .star { animation: tw 3s ease-in-out infinite }
+      @keyframes tw { 50% { opacity: .2 } }
+      .scanbar { animation: sb 6s linear infinite }
+      @keyframes sb { from { transform: translateY(-40px) } to { transform: translateY(340px) } }
+      text { font-family: 'Orbitron','Share Tech Mono','Courier New',monospace }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#sky)"/>
+
+  <!-- stars -->
+  <g fill="#e0aaff">
+    <circle class="star" cx="80" cy="40" r="1.4"/>
+    <circle class="star" cx="210" cy="90" r="1" style="animation-delay:.6s"/>
+    <circle class="star" cx="330" cy="30" r="1.3" style="animation-delay:1.2s"/>
+    <circle class="star" cx="470" cy="70" r="1" style="animation-delay:.3s"/>
+    <circle class="star" cx="760" cy="45" r="1.4" style="animation-delay:1.8s"/>
+    <circle class="star" cx="890" cy="95" r="1" style="animation-delay:.9s"/>
+    <circle class="star" cx="1010" cy="35" r="1.3" style="animation-delay:2.1s"/>
+    <circle class="star" cx="1130" cy="80" r="1" style="animation-delay:1.5s"/>
+  </g>
+
+  <!-- synth sun -->
+  <g clip-path="url(#sunclip)" opacity=".9">
+    <rect x="500" y="110" width="200" height="200" fill="url(#sun)"/>
+    <g fill="#1a0433">
+      <rect x="500" y="200" width="200" height="4"/>
+      <rect x="500" y="215" width="200" height="6"/>
+      <rect x="500" y="232" width="200" height="8"/>
+      <rect x="500" y="251" width="200" height="10"/>
+      <rect x="500" y="272" width="200" height="12"/>
+    </g>
+  </g>
+
+  <!-- city skyline -->
+  <g fill="#0d0221" stroke="#7b2cbf" stroke-width="1">
+    <path d="M0 225 h40 v-50 h30 v30 h25 v-70 h35 v90 h30 v-40 h40 v-30 h20 v70 h40 v-55 h30 v55 h50 v-25 h30 v25 h40 V240 H0z"/>
+    <path d="M760 240 v-30 h40 v-55 h25 v55 h35 v-85 h30 v40 h30 v-20 h45 v60 h30 v-45 h35 v55 h40 v-70 h30 v40 h50 v70z"/>
+  </g>
+  <g fill="#ff2a6d" class="flicker">
+    <rect x="108" y="120" width="4" height="4"/><rect x="118" y="140" width="4" height="4"/>
+    <rect x="300" y="165" width="4" height="4"/><rect x="862" y="130" width="4" height="4"/>
+    <rect x="872" y="150" width="4" height="4"/><rect x="1080" y="150" width="4" height="4"/>
+  </g>
+  <g fill="#05d9e8" class="flicker" style="animation-delay:2s">
+    <rect x="200" y="200" width="4" height="4"/><rect x="420" y="190" width="4" height="4"/>
+    <rect x="980" y="170" width="4" height="4"/><rect x="820" y="180" width="4" height="4"/>
+  </g>
+
+  <!-- perspective grid floor -->
+  <rect y="240" width="1200" height="80" fill="#12022a"/>
+  <g class="grid">
+    <line x1="0" y1="240" x2="1200" y2="240" stroke="#e0aaff" style="stroke-width:2"/>
+    <g class="hl">
+      <line x1="0" y1="246" x2="1200" y2="246"/>
+      <line x1="0" y1="256" x2="1200" y2="256"/>
+      <line x1="0" y1="270" x2="1200" y2="270"/>
+      <line x1="0" y1="290" x2="1200" y2="290"/>
+      <line x1="0" y1="316" x2="1200" y2="316"/>
+    </g>
+    <line x1="600" y1="240" x2="600" y2="320"/>
+    <line x1="560" y1="240" x2="440" y2="320"/><line x1="640" y1="240" x2="760" y2="320"/>
+    <line x1="520" y1="240" x2="280" y2="320"/><line x1="680" y1="240" x2="920" y2="320"/>
+    <line x1="480" y1="240" x2="120" y2="320"/><line x1="720" y1="240" x2="1080" y2="320"/>
+    <line x1="440" y1="240" x2="-40" y2="320"/><line x1="760" y1="240" x2="1240" y2="320"/>
+    <line x1="380" y1="240" x2="-260" y2="320"/><line x1="820" y1="240" x2="1460" y2="320"/>
+  </g>
+
+  <!-- title with glitch layers -->
+  <g text-anchor="middle" font-weight="900" font-size="64" letter-spacing="6">
+    <text class="t1" x="600" y="108" fill="#05d9e8">DARLEY ERICKSON</text>
+    <text class="t2" x="600" y="108" fill="#ff2a6d">DARLEY ERICKSON</text>
+    <text x="600" y="108" fill="url(#title)" filter="url(#glow)">DARLEY ERICKSON</text>
+  </g>
+  <text x="600" y="148" text-anchor="middle" font-size="18" letter-spacing="5" fill="#c77dff" class="flicker">
+    &gt; FULL-STACK DEV // AUTOMAÇÃO // MOBILE<tspan class="blink" fill="#ff2a6d">_</tspan>
+  </text>
+
+  <!-- HUD corners -->
+  <g stroke="#ff2a6d" stroke-width="2" fill="none">
+    <path d="M16 40 V16 H40"/><path d="M1160 16 H1184 V40"/>
+    <path d="M16 280 V304 H40"/><path d="M1184 280 V304 H1160"/>
+  </g>
+  <text x="48" y="30" font-size="11" fill="#ff2a6d" letter-spacing="2">SYS://NEON.CORE v2.0.77</text>
+  <text x="1152" y="30" font-size="11" fill="#05d9e8" letter-spacing="2" text-anchor="end">MOC-MG ▲ ONLINE<tspan class="blink"> ●</tspan></text>
+
+  <rect width="1200" height="320" fill="url(#scan)"/>
+  <rect class="scanbar" width="1200" height="30" fill="#e0aaff" opacity=".05"/>
+</svg>
