@@ -105,11 +105,8 @@ App mobile para **aprender música de forma gamificada**: trilhas de módulos, e
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-0d0221?style=for-the-badge&logo=github&logoColor=c77dff)](https://github.com/DarleyErickson)
-<!-- Descomente e troque pelos seus links:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d0221?style=for-the-badge&logo=linkedin&logoColor=c77dff)](https://linkedin.com/in/SEU-USUARIO)
-[![Instagram](https://img.shields.io/badge/Instagram-0d0221?style=for-the-badge&logo=instagram&logoColor=c77dff)](https://instagram.com/SEU-USUARIO)
-[![Email](https://img.shields.io/badge/Email-0d0221?style=for-the-badge&logo=gmail&logoColor=c77dff)](mailto:SEU-EMAIL)
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d0221?style=for-the-badge&logo=linkedin&logoColor=c77dff)](https://www.linkedin.com/in/darleyerickson/)
+[![Instagram](https://img.shields.io/badge/@darleyerickson-0d0221?style=for-the-badge&logo=instagram&logoColor=c77dff)](https://www.instagram.com/darleyerickson/)
 
 </div>
 
