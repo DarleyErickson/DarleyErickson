@@ -44,7 +44,8 @@ status:      🟣 online — construindo coisas
 
 ### 🤖 DE Promos Gerador — `PROCESSO ATIVO`
 
-[![Acessar](https://img.shields.io/badge/▶_ACESSAR-app.depromos.tech-ff2a6d?style=for-the-badge&labelColor=0d0221)](https://app.depromos.tech)
+[![Site](https://img.shields.io/badge/▶_SITE-depromos.tech-ff2a6d?style=for-the-badge&labelColor=0d0221)](https://depromos.tech)
+[![Plataforma](https://img.shields.io/badge/▶_PLATAFORMA-app.depromos.tech-b026ff?style=for-the-badge&labelColor=0d0221)](https://app.depromos.tech)
 
 Plataforma por assinatura para **afiliados da Shopee**. O assinante recebe as melhores promoções já com o **link de afiliado dele** e a **arte pronta**, compartilha no WhatsApp com um toque e, nos planos maiores, um **bot do Telegram publica sozinho** nos canais e grupos dele.
 
