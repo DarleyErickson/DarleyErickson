@@ -40,13 +40,48 @@ status:      🟣 online — construindo coisas
 
 ## `> ps aux | grep projetos`
 
+> 🔒 Os três primeiros são produtos em desenvolvimento com código fechado, mas dá pra ver os sites no ar.
+
+### 🤖 DE Promos Gerador — `PROCESSO ATIVO`
+
+[![Acessar](https://img.shields.io/badge/▶_ACESSAR-app.depromos.tech-ff2a6d?style=for-the-badge&labelColor=0d0221)](https://app.depromos.tech)
+
+Plataforma por assinatura para **afiliados da Shopee**. O assinante recebe as melhores promoções já com o **link de afiliado dele** e a **arte pronta**, compartilha no WhatsApp com um toque e, nos planos maiores, um **bot do Telegram publica sozinho** nos canais e grupos dele.
+
+- 🔑 Cada assinante usa as próprias credenciais da Open API da Shopee (as chaves ficam criptografadas)
+- 🧩 Extensão de navegador para capturar ofertas, mais um disparador de mensagens para o WhatsApp
+- 💳 Planos com pagamento via Mercado Pago, painel administrativo e adequação à LGPD
+
+![Python](https://img.shields.io/badge/Python-0d0221?style=flat-square&logo=python&logoColor=c77dff) ![JavaScript](https://img.shields.io/badge/JavaScript-0d0221?style=flat-square&logo=javascript&logoColor=c77dff) ![Telegram](https://img.shields.io/badge/Telegram_Bot-0d0221?style=flat-square&logo=telegram&logoColor=c77dff) ![WhatsApp](https://img.shields.io/badge/WhatsApp-0d0221?style=flat-square&logo=whatsapp&logoColor=c77dff) ![Mercado Pago](https://img.shields.io/badge/Mercado_Pago-0d0221?style=flat-square&logo=mercadopago&logoColor=c77dff)
+
+### 📍 Onde Acho MOC — `PROCESSO ATIVO`
+
+[![Acessar](https://img.shields.io/badge/▶_ACESSAR-ondeachomoc.com.br-b026ff?style=for-the-badge&labelColor=0d0221)](https://ondeachomoc.com.br)
+
+**Catálogo inteligente** de empresas e profissionais que atendem **Montes Claros/MG**. É um guia para encontrar quem resolve o seu problema na cidade, não um marketplace. Foi construído com segurança desde o primeiro dia:
+
+- 🛡️ Row Level Security por papel, MFA para administradores e cabeçalhos de segurança
+- ⭐ Avaliações com histórico, sistema de denúncias com ocultação automática e estatísticas diárias
+- 🧪 95+ testes automatizados, backup diário criptografado e privacidade pensada para a LGPD
+
+![Next.js](https://img.shields.io/badge/Next.js_16-0d0221?style=flat-square&logo=nextdotjs&logoColor=c77dff) ![TypeScript](https://img.shields.io/badge/TypeScript-0d0221?style=flat-square&logo=typescript&logoColor=c77dff) ![Supabase](https://img.shields.io/badge/Supabase-0d0221?style=flat-square&logo=supabase&logoColor=c77dff) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d0221?style=flat-square&logo=postgresql&logoColor=c77dff)
+
+### 🎵 MusicaX — `COMPILANDO...`
+
+App mobile para **aprender música de forma gamificada**: trilhas de módulos, exercícios práticos de notas musicais, progresso salvo na nuvem e **conquistas** para desbloquear. Pense num Duolingo, só que da música.
+
+- 🧱 Clean Architecture (domain / data / presentation) com Riverpod e GoRouter
+- 🔐 Login com e-mail e Google, Firestore, Storage, Analytics e Crashlytics
+
+![Flutter](https://img.shields.io/badge/Flutter-0d0221?style=flat-square&logo=flutter&logoColor=c77dff) ![Dart](https://img.shields.io/badge/Dart-0d0221?style=flat-square&logo=dart&logoColor=c77dff) ![Firebase](https://img.shields.io/badge/Firebase-0d0221?style=flat-square&logo=firebase&logoColor=c77dff)
+
+### 🎓 Projetos acadêmicos e estudos
+
 | | Projeto | O que é | Stack |
 |:-:|---|---|---|
-| 🤖 | **PromoBot** | Bot que caça promoções e dispara ofertas automaticamente no WhatsApp, com plataforma web e extensão de navegador | ![Python](https://img.shields.io/badge/Python-0d0221?style=flat-square&logo=python&logoColor=c77dff) |
-| 📍 | **Onde Acho MOC** | Catálogo inteligente de empresas e profissionais de Montes Claros/MG — com RLS, MFA e 95+ testes | ![Next.js](https://img.shields.io/badge/Next.js-0d0221?style=flat-square&logo=nextdotjs&logoColor=c77dff) ![Supabase](https://img.shields.io/badge/Supabase-0d0221?style=flat-square&logo=supabase&logoColor=c77dff) |
-| 🎵 | **MusicaX** | App mobile de música | ![Flutter](https://img.shields.io/badge/Flutter-0d0221?style=flat-square&logo=flutter&logoColor=c77dff) |
 | 📊 | [**SimpliFlix**](https://github.com/DarleyErickson/simpliflix) | Resolve Programação Linear pelo Método Simplex como se fosse streaming: cada iteração é um "episódio" | ![Python](https://img.shields.io/badge/Python-0d0221?style=flat-square&logo=python&logoColor=c77dff) ![JS](https://img.shields.io/badge/JavaScript-0d0221?style=flat-square&logo=javascript&logoColor=c77dff) |
 | 🎮 | [**Gameboxd**](https://github.com/DarleyErickson/gameboxd) | App Flutter para catalogar e avaliar jogos | ![Flutter](https://img.shields.io/badge/Flutter-0d0221?style=flat-square&logo=flutter&logoColor=c77dff) |
+| 🖼️ | [**AI Image Generator**](https://github.com/DarleyErickson/Ai-Image-Generator) | Gerador de imagens com IA, feito como estudo | ![JS](https://img.shields.io/badge/JavaScript-0d0221?style=flat-square&logo=javascript&logoColor=c77dff) |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2a6d,50:b026ff,100:05d9e8&height=3&section=header" width="100%"/>
 
