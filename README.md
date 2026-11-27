@@ -90,7 +90,6 @@ App mobile para **aprender música de forma gamificada**: trilhas de módulos, e
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=DarleyErickson&show_icons=true&count_private=true&hide_border=true&bg_color=0d0221&title_color=ff2a6d&icon_color=05d9e8&text_color=e0aaff&ring_color=b026ff" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarleyErickson&layout=compact&hide_border=true&bg_color=0d0221&title_color=ff2a6d&text_color=e0aaff" />
 
 <img src="https://streak-stats.demolab.com?user=DarleyErickson&hide_border=true&background=0D0221&ring=B026FF&fire=FF2A6D&currStreakLabel=05D9E8&sideLabels=E0AAFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C77DFF&stroke=3B0A6B" />
