@@ -38,6 +38,14 @@
       @keyframes tw { 50% { opacity: .2 } }
       .scanbar { animation: sb 6s linear infinite }
       @keyframes sb { from { transform: translateY(-40px) } to { transform: translateY(340px) } }
+      .fly { animation: fly 9s linear infinite }
+      @keyframes fly { from { transform: translate(-260px, 0) } to { transform: translate(1460px, -40px) } }
+      .bob { animation: bob 1.6s ease-in-out infinite }
+      @keyframes bob { 50% { transform: translateY(-6px) } }
+      .trail { animation: tr .25s steps(2) infinite }
+      @keyframes tr { 50% { opacity: .55 } }
+      .hover { animation: hv .5s ease-in-out infinite alternate }
+      @keyframes hv { from { opacity: .5 } to { opacity: 1 } }
       text { font-family: 'Orbitron','Share Tech Mono','Courier New',monospace }
     </style>
   </defs>
@@ -100,6 +108,61 @@
     <line x1="480" y1="240" x2="120" y2="320"/><line x1="720" y1="240" x2="1080" y2="320"/>
     <line x1="440" y1="240" x2="-40" y2="320"/><line x1="760" y1="240" x2="1240" y2="320"/>
     <line x1="380" y1="240" x2="-260" y2="320"/><line x1="820" y1="240" x2="1460" y2="320"/>
+  </g>
+
+  <!-- flying time-machine car -->
+  <defs>
+    <linearGradient id="fire" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".15" stop-color="#05d9e8"/>
+      <stop offset=".6" stop-color="#b026ff" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#b026ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fire2" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".2" stop-color="#ff2a6d"/>
+      <stop offset="1" stop-color="#ff2a6d" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a2a55"/>
+      <stop offset="1" stop-color="#140826"/>
+    </linearGradient>
+    <filter id="soft" x="-50%" y="-200%" width="200%" height="500%">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+  </defs>
+  <g class="fly">
+    <g class="bob">
+      <g transform="translate(0 196) rotate(-4) scale(1.3)">
+        <!-- light trails -->
+        <g class="trail">
+          <rect x="-170" y="21" width="172" height="4" rx="2" fill="url(#fire)"/>
+          <rect x="-170" y="21" width="172" height="4" rx="2" fill="url(#fire)" filter="url(#soft)"/>
+          <rect x="-120" y="13" width="124" height="2.5" rx="1" fill="url(#fire2)"/>
+        </g>
+        <!-- hover wheels (folded flat) -->
+        <ellipse class="hover" cx="30" cy="30" rx="15" ry="3.5" fill="#05d9e8" filter="url(#soft)"/>
+        <ellipse class="hover" cx="112" cy="30" rx="15" ry="3.5" fill="#05d9e8" filter="url(#soft)"/>
+        <ellipse cx="30" cy="29" rx="13" ry="2.5" fill="#e0fbff"/>
+        <ellipse cx="112" cy="29" rx="13" ry="2.5" fill="#e0fbff"/>
+        <!-- body: low wedge with gull-wing cabin -->
+        <path d="M0 21 L3 13 L44 9 L62 -1 L94 -1 L112 9 L146 13 L150 20 L144 26 L6 26 Z"
+              fill="url(#steel)" stroke="#c77dff" stroke-width="1.6" stroke-linejoin="round"/>
+        <path d="M64 2 L92 2 L105 9 L50 10 Z" fill="#05d9e8" opacity=".35" stroke="#05d9e8" stroke-width="1"/>
+        <line x1="78" y1="2" x2="78" y2="10" stroke="#c77dff" stroke-width="1"/>
+        <line x1="4" y1="17" x2="148" y2="17" stroke="#7b2cbf" stroke-width="1"/>
+        <!-- rear vents / reactor -->
+        <g fill="#ff2a6d"><rect x="2" y="12" width="10" height="2.5"/><rect x="2" y="16" width="10" height="2"/></g>
+        <circle cx="22" cy="8" r="4" fill="#0d0221" stroke="#05d9e8" stroke-width="1.5"/>
+        <circle class="hover" cx="22" cy="8" r="1.8" fill="#05d9e8"/>
+        <!-- headlights & tail -->
+        <rect x="142" y="14" width="7" height="3" fill="#fff" filter="url(#soft)"/>
+        <rect x="142" y="14" width="7" height="3" fill="#fffbe0"/>
+        <!-- electric sparks -->
+        <path class="trail" d="M54 26 l-4 6 l5 -1 l-4 7" stroke="#05d9e8" stroke-width="1.2" fill="none"/>
+        <path class="trail" d="M96 26 l3 5 l-4 0 l3 6" stroke="#05d9e8" stroke-width="1.2" fill="none" style="animation-delay:.12s"/>
+      </g>
+    </g>
   </g>
 
   <!-- title with glitch layers -->
