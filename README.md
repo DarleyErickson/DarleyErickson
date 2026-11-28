@@ -10,6 +10,16 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2a6d,50:b026ff,100:05d9e8&height=3&section=header" width="100%"/>
 
+## `> ping darley`
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-0d0221?style=for-the-badge&logo=github&logoColor=c77dff)](https://github.com/DarleyErickson)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d0221?style=for-the-badge&logo=linkedin&logoColor=c77dff)](https://www.linkedin.com/in/darleyerickson/)
+[![Instagram](https://img.shields.io/badge/@darleyerickson-0d0221?style=for-the-badge&logo=instagram&logoColor=c77dff)](https://www.instagram.com/darleyerickson/)
+
+</div>
+
 ## `> whoami`
 
 ```yaml
@@ -98,15 +108,5 @@ App mobile para **aprender música de forma gamificada**: trilhas de módulos, e
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2a6d,50:b026ff,100:05d9e8&height=3&section=header" width="100%"/>
-
-## `> ping darley`
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-0d0221?style=for-the-badge&logo=github&logoColor=c77dff)](https://github.com/DarleyErickson)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d0221?style=for-the-badge&logo=linkedin&logoColor=c77dff)](https://www.linkedin.com/in/darleyerickson/)
-[![Instagram](https://img.shields.io/badge/@darleyerickson-0d0221?style=for-the-badge&logo=instagram&logoColor=c77dff)](https://www.instagram.com/darleyerickson/)
-
-</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05d9e8,50:b026ff,100:ff2a6d&height=120&section=footer&text=END%20OF%20TRANSMISSION&fontSize=20&fontColor=ffffff&fontAlignY=70" width="100%"/>
