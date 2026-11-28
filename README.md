@@ -94,7 +94,6 @@ App mobile para **aprender música de forma gamificada**: trilhas de módulos, e
 
 <img src="https://streak-stats.demolab.com?user=DarleyErickson&hide_border=true&background=0D0221&ring=B026FF&fire=FF2A6D&currStreakLabel=05D9E8&sideLabels=E0AAFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C77DFF&stroke=3B0A6B" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DarleyErickson&hide_border=true&bg_color=0d0221&color=e0aaff&line=b026ff&point=ff2a6d&area=true&area_color=b026ff" />
 
 </div>
 
