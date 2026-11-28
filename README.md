@@ -20,6 +20,8 @@
 
 </div>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff2a6d,50:b026ff,100:05d9e8&height=3&section=header" width="100%"/>
+
 ## `> whoami`
 
 ```yaml
